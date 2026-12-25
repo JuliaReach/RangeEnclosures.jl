@@ -1,7 +1,7 @@
 [deps]
 AffineArithmetic = "2e89c364-fad6-56cb-99bd-ebadcd2cf8d2"
 Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
-Clarabel = "61c947e1-3e6d-4ee4-985a-eec8c727bd6e"
+CSDP = "0a46da34-8e4b-519e-b418-48813639ff34"
 DynamicPolynomials = "7c1d4256-1411-5781-91ec-d7bc3513ac07"
 ExplicitImports = "7d51a73a-1435-4ff3-83d9-f097790105c7"
 IntervalOptimisation = "c7c68f13-a4a2-5b9a-b424-07d005f8d9d2"
@@ -13,7 +13,7 @@ Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 [compat]
 AffineArithmetic = "0.3"
 Aqua = "0.8.9"
-Clarabel = "0.11"
+CSDP = "1"
 DynamicPolynomials = "0.3 - 0.7"
 ExplicitImports = "1.15"
 IntervalOptimisation = "0.5"

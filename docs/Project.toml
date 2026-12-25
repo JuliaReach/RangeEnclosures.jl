@@ -1,6 +1,6 @@
 [deps]
 AffineArithmetic = "2e89c364-fad6-56cb-99bd-ebadcd2cf8d2"
-Clarabel = "61c947e1-3e6d-4ee4-985a-eec8c727bd6e"
+CSDP = "0a46da34-8e4b-519e-b418-48813639ff34"
 DisplayAs = "0b91fe84-8a4c-11e9-3e1d-67c38462b6d6"
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 DocumenterCitations = "daee34ce-89f3-4625-b898-19384cb65244"
@@ -12,7 +12,7 @@ TaylorModels = "314ce334-5f6e-57ae-acf6-00b6e903104a"
 
 [compat]
 AffineArithmetic = "0.3"
-Clarabel = "0.11"
+CSDP = "1"
 DisplayAs = "0.1"
 Documenter = "1"
 DocumenterCitations = "1.3"
