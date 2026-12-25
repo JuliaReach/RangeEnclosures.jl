@@ -161,9 +161,9 @@ result of this algorithm is not rigorous.
 ### Examples
 
 ```jldoctest
-julia> using Clarabel, DynamicPolynomials, SumOfSquares
+julia> using CSDP, DynamicPolynomials, SumOfSquares
 
-julia> backend = SumOfSquares.optimizer_with_attributes(() -> Clarabel.Optimizer(verbose=false));
+julia> backend = SumOfSquares.optimizer_with_attributes(CSDP.Optimizer, MOI.Silent() => true);
 
 julia> @polyvar x;
 
